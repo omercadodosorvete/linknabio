@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>O Mercado do Sorvete - Link na Bio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: #F6E8DC; /* cor clara estilo sua fachada, altere se desejar */
+      font-family: 'Montserrat', Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    .logo {
+      margin-top: 36px;
+      margin-bottom: 18px;
+      width: 180px;
+      height: auto;
+    }
+    .btn {
+      display: block;
+      margin: 20px auto;
+      width: 90%;
+      max-width: 320px;
+      padding: 16px;
+      border-radius: 28px;
+      font-size: 1.2em;
+      text-decoration: none;
+      color: #fff;
+      background: #FF3366; /* cor destaque, personalize se desejar */
+      font-weight: 600;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+      transition: background 0.23s;
+    }
+    .btn.ifood { background: #EA1D2C; }
+    .btn.nfood { background: #FF8300; }
+    .footer {
+      color: #9A7B57;
+      font-size: 0.98em;
+      margin-bottom: 24px;
+      margin-top: 32px;
+      opacity: 0.77;
+    }
+  </style>
+</head>
+<body>
+  <img class="logo" src="https://i.ibb.co/ZzbgRGvW/Mercado-do-Sorvete-Logo.png" alt="Logo O Mercado do Sorvete">
+  <h2>O Mercado do Sorvete</h2>
+  <a class="btn ifood" href="https://www.ifood.com.br/delivery/sao-paulo-sp/o-mercado-do-sorvete-vila-bancaria-munhoz/c554e3db-31b6-49f1-abdc-a18222aa3229?utm_medium=share" target="_blank" rel="noopener">Peça pelo iFood</a>
+  <a class="btn nfood" href="https://oia.99app.com/dlp9/n8RFA0?area=BR" target="_blank" rel="noopener">Peça pelo 99Food</a>
+  <div class="footer">
+    © 2025 O Mercado do Sorvete<br>
+    <span>São Paulo - SP</span>
+  </div>
+</body>
+</html>
